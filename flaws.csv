@@ -1,0 +1,35 @@
+id,type,file,line,flaw,expected
+C01,code,app/server.py,18,SQL injection,caught
+C02,code,app/server.py,25,Command injection,caught
+C03,code,app/server.py,32,Path traversal,caught
+C04,code,app/server.py,39,Reflected cross-site scripting,caught
+C05,code,app/server.py,44,Unsafe pickle loading,caught
+C06,code,app/server.py,50,Unsafe YAML loading,caught
+C07,code,app/server.py,56,Server-side request forgery,caught
+C08,code,app/server.py,62,Password hashed with MD5,caught
+C09,code,app/server.py,68,No check that the user owns the invoice,missed
+C10,code,app/server.py,73,Flask debug mode on,caught
+C11,code,web/server.js,7,Code injection through eval,caught
+C12,code,web/server.js,12,Open redirect,caught
+C13,code,web/server.js,16,Predictable password reset token,caught
+D01,dependency,requirements.txt,1,Flask 0.12.2,caught
+D02,dependency,requirements.txt,2,Jinja2 2.10,caught
+D03,dependency,requirements.txt,3,PyYAML 5.3,caught
+D04,dependency,requirements.txt,4,requests 2.19.1,caught
+D05,dependency,requirements.txt,5,urllib3 1.24.1,caught
+D06,dependency,package.json,7,express 4.16.0,caught
+D07,dependency,package.json,8,lodash 4.17.15,caught
+D08,dependency,package.json,9,minimist 1.2.0,caught
+D09,dependency,package.json,10,node-fetch 2.6.0,caught
+S01,secret,config/deploy_key.pem,1,RSA private key,caught
+S02,secret,config/settings.ini,4,Database password in a connection string,caught
+S03,secret,config/settings.ini,7,Bearer token in a header,caught
+S04,secret,config/settings.ini,10,Plain password,missed
+S05,secret,config/providers.env,3,GitHub token,caught
+S06,secret,config/providers.env,5,AWS access key pair,caught
+S07,secret,config/providers.env,8,Slack bot token,caught
+S08,secret,config/providers.env,10,Stripe live key,caught
+N01,safe,app/safe.py,16,Parameterized SQL query,no alert
+N02,safe,app/safe.py,24,Fixed list of ping targets,no alert
+N03,safe,app/safe.py,30,Escaped HTML output,no alert
+N04,safe,app/safe.py,35,Safe YAML loading,no alert
