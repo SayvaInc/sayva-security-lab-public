@@ -4,7 +4,7 @@
   "private": true,
   "description": "Deliberately vulnerable test code. Do not deploy.",
   "dependencies": {
-    "express": "4.16.0",
+    "express": "4.22.3",
     "lodash": "4.17.15",
     "minimist": "1.2.0",
     "node-fetch": "2.6.0"
